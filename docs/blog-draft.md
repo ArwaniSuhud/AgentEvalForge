@@ -1,5 +1,7 @@
 # Building AgentEval Forge with Kiro: Specs First, Then Code
 
+*This post was written as part of the Kiroween 2026 hackathon.*
+
 *Draft blog post — AgentEval Forge, Kiroween 2026 (Skeleton Crew)*
 
 Most tools I built started the messy way: code first, explanation later. AgentEval Forge started the other way — a template for building and evaluating AI agents with Kiro, whose first artefact was a spec, not code.
@@ -39,3 +41,8 @@ Three things. First, the spec before the code: EARS requirements forced me to de
 AgentEval Forge is a template, not a product — deliberately small. Clone it, run `pytest -q` and the two bundled eval files, and open the leaderboard at `http://localhost:8000`. Then add your own executor — spec first — and let the harness score it.
 
 *Try it: clone the repository, follow the README quick start, and run your first eval — no API keys required.*
+
+---
+
+- Repo: https://github.com/ArwaniSuhud/AgentEvalForge
+- Kiroween 2026 submission: https://devpost.com/software/agenteval-forge
